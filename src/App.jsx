@@ -11,15 +11,19 @@ import "./styles/App.css";
 function App() {
   return (
     <Router>
-      <Header />
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/apps" element={<AllApps />} />
-        <Route path="/app/:id" element={<AppDetails />} />
-        <Route path="/installation" element={<MyInstallation />} />
-        <Route path="*" element={<Error />} />
-      </Routes>
-      <Footer />
+      <div className="app-wrapper">
+        <Header />
+        <main>
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/apps" element={<AllApps />} />
+            <Route path="/app/:id" element={<AppDetails />} />
+            <Route path="/installation" element={<MyInstallation />} />
+            <Route path="*" element={<Error />} />
+          </Routes>
+        </main>
+        <Footer />
+      </div>
     </Router>
   );
 }
