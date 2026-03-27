@@ -3,6 +3,10 @@ import { useNavigate } from "react-router-dom";
 export default function Error() {
   const navigate = useNavigate();
 
+  const handleGoHome = () => {
+    navigate("/", { replace: true });
+  };
+
   return (
     <div className="container">
       <div className="error-page">
@@ -11,7 +15,7 @@ export default function Error() {
         <p className="error-description">
           The page you're looking for doesn't exist or has been moved.
         </p>
-        <button className="btn btn-primary" onClick={() => navigate("/")}>
+        <button className="btn btn-primary" onClick={handleGoHome}>
           Go Back Home
         </button>
       </div>
