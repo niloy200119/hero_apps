@@ -117,7 +117,7 @@ Vercel will automatically detect the push and deploy the new version.
 
 ## Support
 For deployment issues, contact:
-- **Developer**: Niloy Barman
+- **Developer**: Niloy
 - **Email**: niloy200116@yahoo.com
 - **GitHub**: https://github.com/niloy200119
 
